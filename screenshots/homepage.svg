@@ -1,0 +1,40 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='675' viewBox='0 0 1200 675'>
+<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#7f1d2d'/><stop offset='.55' stop-color='#c81e3a'/><stop offset='1' stop-color='#5b1020'/></linearGradient></defs>
+<rect width='1200' height='675' fill='#fff7f7'/>
+<rect width='1200' height='72' fill='white'/>
+<text x='48' y='46' font-family='Arial' font-size='34' font-weight='700'><tspan fill='#c81e3a'>Bl</tspan><tspan fill='#16213e'>oodMap</tspan></text>
+<text x='250' y='44' font-family='Arial' font-size='16' fill='#c81e3a'>24/7 LIVE NETWORK</text>
+<text x='520' y='44' font-family='Arial' font-size='18' fill='#222'>Home    Find a donor    Emergency request</text>
+<rect x='950' y='16' width='205' height='42' rx='10' fill='#e11d48'/>
+<text x='975' y='43' font-family='Arial' font-size='17' font-weight='700' fill='white'>Emergency blood</text>
+<rect y='72' width='1200' height='603' fill='url(#g)'/>
+<circle cx='1020' cy='210' r='190' fill='#ffffff' opacity='.08'/><circle cx='110' cy='600' r='170' fill='#ffffff' opacity='.07'/>
+<rect x='48' y='112' width='430' height='36' rx='18' fill='#ffffff' opacity='.16'/>
+<text x='68' y='136' font-family='Arial' font-size='16' fill='white'>Bangladesh - Live blood donation network</text>
+<text x='48' y='215' font-family='Arial' font-size='56' font-weight='800' fill='white'>One bag of blood,</text>
+<text x='48' y='278' font-family='Arial' font-size='56' font-weight='800' fill='white'>one new life.</text>
+<text x='48' y='330' font-family='Arial' font-size='21' fill='#ffe4e6'>Find a suitable donor near you in a crisis -</text>
+<text x='48' y='362' font-family='Arial' font-size='21' fill='#ffe4e6'>by blood group, district and upazila.</text>
+<rect x='48' y='398' width='560' height='150' rx='18' fill='white'/>
+<text x='76' y='435' font-family='Arial' font-size='19' font-weight='700' fill='#16213e'>Select blood group</text>
+<g font-family='Arial' font-size='20' font-weight='700' text-anchor='middle'>
+<rect x='76' y='455' width='58' height='48' rx='10' fill='#ffe4e6'/><text x='105' y='487' fill='#c81e3a'>A+</text>
+<rect x='144' y='455' width='58' height='48' rx='10' fill='#f1f5f9'/><text x='173' y='487' fill='#334155'>A-</text>
+<rect x='212' y='455' width='58' height='48' rx='10' fill='#f1f5f9'/><text x='241' y='487' fill='#334155'>B+</text>
+<rect x='280' y='455' width='58' height='48' rx='10' fill='#f1f5f9'/><text x='309' y='487' fill='#334155'>B-</text>
+<rect x='348' y='455' width='66' height='48' rx='10' fill='#f1f5f9'/><text x='381' y='487' fill='#334155'>AB+</text>
+<rect x='424' y='455' width='66' height='48' rx='10' fill='#f1f5f9'/><text x='457' y='487' fill='#334155'>AB-</text>
+<rect x='500' y='455' width='44' height='48' rx='10' fill='#e11d48'/><text x='522' y='487' fill='white'>O+</text>
+</g>
+<rect x='48' y='575' width='250' height='54' rx='12' fill='white'/>
+<text x='82' y='610' font-family='Arial' font-size='20' font-weight='700' fill='#c81e3a'>Find a donor</text>
+<rect x='322' y='575' width='250' height='54' rx='12' fill='none' stroke='white' stroke-width='2'/>
+<text x='362' y='610' font-family='Arial' font-size='20' font-weight='700' fill='white'>Become a donor</text>
+<rect x='690' y='125' width='430' height='430' rx='24' fill='#fff1f2'/>
+<text x='730' y='170' font-family='Arial' font-size='20' font-weight='700' fill='#16213e'>Donors across Bangladesh</text>
+<g fill='#e11d48'><circle cx='790' cy='255' r='16'/><circle cx='900' cy='220' r='13'/><circle cx='1010' cy='300' r='17'/><circle cx='850' cy='380' r='14'/><circle cx='970' cy='455' r='16'/><circle cx='765' cy='470' r='12'/></g>
+<g stroke='#fda4af' stroke-width='3' stroke-dasharray='7 7'><path d='M790 255 L900 220 L1010 300 L970 455 L850 380 L765 470 Z' fill='none'/></g>
+<rect x='730' y='485' width='350' height='48' rx='12' fill='white'/>
+<text x='752' y='516' font-family='Arial' font-size='18' fill='#334155'>64 districts - 24/7 helpline +880 1707-240307</text>
+<text x='48' y='660' font-family='Arial' font-size='15' fill='#fecdd3'>bloodmap.morningit.org - BloodMap by Morning-IT, Rohanpur</text>
+</svg>
